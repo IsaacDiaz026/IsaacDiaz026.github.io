@@ -1,0 +1,22 @@
+title: Isaac Diaz
+description: Personal website, blog, and software tools
+url: "https://isaacdiaz026.github.io"
+
+author:
+  name: Isaac Diaz
+  email: diazi247@gmail.com
+
+theme: minima
+
+minima:
+  skin: classic
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /blog/:year/:month/:day/:title/
+
+nav_pages:
+  - About
+  - Blog
